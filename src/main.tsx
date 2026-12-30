@@ -5,6 +5,7 @@ import '@fontsource-variable/fraunces/full-italic.css';
 import '@fontsource-variable/dm-sans';
 import '@fontsource-variable/jetbrains-mono';
 import './styles.css';
+import './styles-content.css';
 import App from './App';
 
 createRoot(document.getElementById('root')!).render(
